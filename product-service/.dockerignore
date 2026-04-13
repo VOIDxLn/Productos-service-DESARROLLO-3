@@ -1,0 +1,6 @@
+# Ignorar todo
+*
+
+# PERMITIR lo necesario
+target/*
+!target/*.jar
